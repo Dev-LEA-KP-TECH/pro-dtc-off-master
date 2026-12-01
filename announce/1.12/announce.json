@@ -1,0 +1,37 @@
+{
+ "v": 1,
+ "version": "1.12",
+ "date": "2026-12-01",
+ "size": 41514895,
+ "title": "หน้าต่างอัปเดตพอดีจอโน้ตบุ๊ก • รายการยาวเลื่อนดูได้",
+ "alt": "อัปเดต 1.12 มาแล้ว: หน้าต่างอัปเดตพอดีจอโน้ตบุ๊ก 1366 × 768 รายการยาวเลื่อนดูได้ ปุ่มอยู่ในจอเสมอ • อย่างอื่นเหมือน 1.11 • เปิดโปรแกรมแล้วกด “อัปเดตเลย”",
+ "changes": [
+  {
+   "text": "แก้: หน้าต่างอัปเดตพอดีจอเสมอ — จอโน้ตบุ๊ก 1366 × 768 ย่อให้พอดีก่อน ถ้ารายการยาวเลื่อนดูในกรอบรายการได้ ปุ่มอยู่ในจอเสมอ (เดิมรายการท้าย ๆ ถูกตัด)",
+   "kind": "new"
+  },
+  {
+   "text": "อย่างอื่นเหมือน 1.11 • ภาษาไทย / อังกฤษ / ลาว • โปรแกรมไม่แก้ checksum",
+   "kind": "same"
+  }
+ ],
+ "images": [
+  {
+   "file": "feature112.png",
+   "role": "feature",
+   "title": "หน้าต่างอัปเดต",
+   "text": "จอโน้ตบุ๊ก 1366 × 768: หน้าต่างอัปเดตพอดีจอ ปุ่มอยู่ในจอเสมอ รายการยาวเลื่อนดูได้",
+   "note": "ภาพจากโปรแกรม 1.12 (ไม่มีข้อมูลลูกค้า)",
+   "w": 1024,
+   "h": 539
+  },
+  {
+   "file": "offer.png",
+   "w": 1024,
+   "h": 778,
+   "role": "howto",
+   "title": "หน้าต่างอัปเดตในโปรแกรม"
+  }
+ ],
+ "source": "feature112.png: the update window of the 1.12 program offering 1.11 -> 1.12 with the 1.12 notes, rendered in the cloud by installer/render_update_card.py (offscreen, the program bundled fonts, window 1366x728 at 2x, no licence), caption bar drawn with Qt (same look as 1.04 - 1.11), scaled into 1024 x 539; offer.png drawn by the 1.12 code during RELEASE. No customer data."
+}

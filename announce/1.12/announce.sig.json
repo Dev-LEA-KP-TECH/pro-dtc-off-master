@@ -1,0 +1,11 @@
+{
+ "manifest": {
+  "version": "1.12",
+  "pack_sha256": "35fea305ef771fff706ac2f169fc4fd9940873a49673872e0a1173faaa069f1d",
+  "images": {
+   "feature112.png": "a92a2ccace0d65d43850e83acd8c35565375a5645a59a83f943ba1ed61977e5a",
+   "offer.png": "824342d6ad9cb4e5c9780cacf096e1fdf899a649cb06ca3f133708e6b568e884"
+  }
+ },
+ "signature": "32His+UF/9MWv+Pt9/Pfa0fThbZnQNpwtVOX1vmLVO+OQaonFUOEQ0Dhr8kQVlflOOmuRu1KkvALkWIvtoQ+BA=="
+}
