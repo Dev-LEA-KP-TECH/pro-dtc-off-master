@@ -1,15 +1,15 @@
 {
  "manifest": {
-  "version": "1.12",
-  "url": "https://raw.githubusercontent.com/Dev-LEA-KP-TECH/pro-dtc-off-master/updates/PRO_DTC_OFF_MASTER_Setup_1.12.exe",
-  "sha256": "ba8bfd07e58c4194ddb67d173e95330878aef64c0d62452db83f6e72b798af60",
-  "size": 41514895,
+  "version": "1.13",
+  "url": "https://raw.githubusercontent.com/Dev-LEA-KP-TECH/pro-dtc-off-master/updates/PRO_DTC_OFF_MASTER_Setup_1.13.exe",
+  "sha256": "ba4a84a0b1fc0e67801713c24f314d681bae9ef55a9b6e6d726b152f4106b876",
+  "size": 41743623,
   "notes": [
-   "แก้: หน้าต่างอัปเดตพอดีจอเสมอ — จอโน้ตบุ๊ก 1366 × 768 ย่อให้พอดีก่อน ถ้ารายการยาวเลื่อนดูในกรอบรายการได้ ปุ่มอยู่ในจอเสมอ (เดิมรายการท้าย ๆ ถูกตัด)",
-   "อย่างอื่นเหมือน 1.11 • ภาษาไทย / อังกฤษ / ลาว • โปรแกรมไม่แก้ checksum"
+   "ปรับปรุงความปลอดภัยและเสถียรภาพภายในโปรแกรม",
+   "อย่างอื่นเหมือน 1.12 ทุกอย่าง • โปรแกรมไม่แก้ checksum"
   ],
   "min_version": "0",
-  "published": "2026-12-01"
+  "published": "2026-12-05"
  },
- "signature": "s1P2vegNhhe4AIu9Be03HdkhgJlc4UEKDF2R9yseAPZltFKJaw6fijjnJWz9GxHI5eGw65HquvogurCaB0+hAA=="
+ "signature": "hAEnyyVtWIFBrVreZfzmWRL4xU30m0pICytS8cZ2cTCYjlJBzMqhJuQWaDmAFXDwniW7zRp8/n5U+QKrFGGMBw=="
 }
