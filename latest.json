@@ -1,15 +1,17 @@
 {
  "manifest": {
-  "version": "1.13",
-  "url": "https://raw.githubusercontent.com/Dev-LEA-KP-TECH/pro-dtc-off-master/updates/PRO_DTC_OFF_MASTER_Setup_1.13.exe",
-  "sha256": "ba4a84a0b1fc0e67801713c24f314d681bae9ef55a9b6e6d726b152f4106b876",
-  "size": 41743623,
+  "version": "1.15",
+  "url": "https://github.com/Dev-LEA-KP-TECH/pro-dtc-off-master/releases/download/v1.15/PRO_DTC_OFF_MASTER_Setup_1.15.exe",
+  "sha256": "dec0d09ee79e1b6d0fe8aa8f47f877197f10ace6fa7e6abea207107fa49f0767",
+  "size": 141578959,
   "notes": [
-   "ปรับปรุงความปลอดภัยและเสถียรภาพภายในโปรแกรม",
-   "อย่างอื่นเหมือน 1.12 ทุกอย่าง • โปรแกรมไม่แก้ checksum"
+   "เพิ่มการ์ดตัดระบบในแมพ: DPF / EGR / ADBLUE / IMMO",
+   "กดตัด = ปิดรหัส DTC ของระบบนั้นให้เอง กดอีกครั้งคืนค่าเดิม",
+   "หน้าตาใหม่ สวิตช์เปิด/ปิดชัดเจน + เตือนก่อนบันทึก IMMO",
+   "รองรับ 14 ภาษา • โปรแกรมไม่แก้ checksum (เครื่องเขียนกล่องแก้)"
   ],
   "min_version": "0",
-  "published": "2026-12-05"
+  "published": "2026-12-09"
  },
- "signature": "hAEnyyVtWIFBrVreZfzmWRL4xU30m0pICytS8cZ2cTCYjlJBzMqhJuQWaDmAFXDwniW7zRp8/n5U+QKrFGGMBw=="
+ "signature": "sKFYpy1GtYI5h2sP/uGapL8syLr50rN4E78CHprqlhFB/XsdSAPvusUAHG/gYet+QhtZkop8Kc7rvcBtZl+fCA=="
 }
