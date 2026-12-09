@@ -1,0 +1,31 @@
+{
+ "v": 1,
+ "version": "1.16",
+ "title": "รองรับ Isuzu U5 + คู่มือตัดสาย IMMO + Bosch EDC16 เพิ่ม",
+ "alt": "อัปเดต 1.16 มาแล้ว: รองรับไฟล์ Isuzu U5 (D-Max/MU-X คอมมอนเรล) เปิดตาราง DTC และปิดรหัสได้ • Isuzu เพิ่มคู่มือตัดสายกันขโมย IMMO พร้อมใบตัดสาย PDF/QR • รองรับ Bosch EDC16 เพิ่ม • เปิดโปรแกรมแล้วกด “อัปเดตเลย”",
+ "changes": [
+  {
+   "text": "รองรับไฟล์ Isuzu U5 ดีเซลคอมมอนเรล (D-Max / MU-X) — เปิดตาราง DTC และปิดรหัสได้",
+   "kind": "new"
+  },
+  {
+   "text": "Isuzu: คู่มือตัดสายกันขโมย IMMO เด้งบอกขาที่ปลั๊ก ECU พร้อมผัง รูปจริง และใบตัดสาย PDF/QR",
+   "kind": "new"
+  },
+  {
+   "text": "รองรับกล่อง Bosch EDC16 เพิ่ม (PSA, Chevrolet Captiva) • ปรับปรุงความเสถียร • โปรแกรมไม่แก้ checksum",
+   "kind": "same"
+  }
+ ],
+ "images": [
+  {
+   "file": "offer.png",
+   "w": 1024,
+   "h": 904,
+   "role": "howto",
+   "title": "update window"
+  }
+ ],
+ "date": "2026-12-10",
+ "size": 87355320
+}

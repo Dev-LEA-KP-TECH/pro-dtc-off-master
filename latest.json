@@ -1,17 +1,17 @@
 {
  "manifest": {
-  "version": "1.15",
-  "url": "https://github.com/Dev-LEA-KP-TECH/pro-dtc-off-master/releases/download/v1.15/PRO_DTC_OFF_MASTER_Setup_1.15.exe",
-  "sha256": "dec0d09ee79e1b6d0fe8aa8f47f877197f10ace6fa7e6abea207107fa49f0767",
-  "size": 141578959,
+  "version": "1.16",
+  "url": "https://raw.githubusercontent.com/Dev-LEA-KP-TECH/pro-dtc-off-master/updates/PRO_DTC_OFF_MASTER_Setup_1.16.exe",
+  "sha256": "68d7c89327e42c768559ba6ac11bbc534096af011eba531be7702ac973c3e73b",
+  "size": 87355320,
   "notes": [
-   "เพิ่มการ์ดตัดระบบในแมพ: DPF / EGR / ADBLUE / IMMO",
-   "กดตัด = ปิดรหัส DTC ของระบบนั้นให้เอง กดอีกครั้งคืนค่าเดิม",
-   "หน้าตาใหม่ สวิตช์เปิด/ปิดชัดเจน + เตือนก่อนบันทึก IMMO",
-   "รองรับ 14 ภาษา • โปรแกรมไม่แก้ checksum (เครื่องเขียนกล่องแก้)"
+   "รองรับไฟล์ Isuzu U5 ดีเซลคอมมอนเรล (D-Max / MU-X) — เปิดตาราง DTC และปิดรหัสได้",
+   "Isuzu: เพิ่มคู่มือตัดสายกันขโมย IMMO เด้งบอกขาที่ปลั๊ก ECU พร้อมผัง รูปจริง และใบตัดสาย PDF/QR",
+   "รองรับกล่อง Bosch EDC16 เพิ่ม (PSA, Chevrolet Captiva)",
+   "ปรับปรุงความเสถียรและหน้าตาโปรแกรม • โปรแกรมไม่แก้ checksum"
   ],
   "min_version": "0",
-  "published": "2026-12-09"
+  "published": "2026-12-10"
  },
- "signature": "sKFYpy1GtYI5h2sP/uGapL8syLr50rN4E78CHprqlhFB/XsdSAPvusUAHG/gYet+QhtZkop8Kc7rvcBtZl+fCA=="
+ "signature": "6/ZQ/KTDIldWip3K4FW1+ANswCsm4LzdKPZvAJxjsW3dH3Nw9JpAS2Vo92S8i+2ZyrI2L21N5PlckEvD4y5GCg=="
 }
