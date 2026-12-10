@@ -1,18 +1,19 @@
 {
  "manifest": {
-  "version": "1.18",
-  "url": "https://raw.githubusercontent.com/Dev-LEA-KP-TECH/pro-dtc-off-master/updates/PRO_DTC_OFF_MASTER_Setup_1.18.exe",
-  "sha256": "91324706cf55de065b83e528d757ebbcb44e51e20ff5ba4661b28ef072b1b2fd",
-  "size": 87369369,
+  "version": "1.19",
+  "url": "https://raw.githubusercontent.com/Dev-LEA-KP-TECH/pro-dtc-off-master/updates/PRO_DTC_OFF_MASTER_Setup_1.19.exe",
+  "sha256": "8b1add4ba43cae979448ed52b0caaa0777a669deb8e31bc4306965bc8ca385fc",
+  "size": 87440923,
   "notes": [
-   "Isuzu: การ์ด / สวิตช์ EGR ปิดรหัส P1404 (ตำแหน่งปิดวาล์ว EGR) ให้ด้วย ไม่ต้องกดปิดเอง",
-   "Isuzu U5 3.0 / 2.4: ไฟล์ที่ปิด DTC แล้วแสดงว่าปิด • กดปิดเขียนแบบไฟล์ปิด DTC ของ U5 • เปิดทั้งหมดพร้อม ORI ไม่ถาม ORI ซ้ำ",
-   "รหัส P1404 ของ Isuzu แสดงความหมายจริงแทน “ผู้ผลิตกำหนด”",
-   "ส่งสถิติการใช้งานให้ทีมงาน (เครื่องที่มี License) ไม่ส่งตัวไฟล์ / ชื่อไฟล์ • ดูรายละเอียดที่ “ความเป็นส่วนตัว” ในหน้าโปรไฟล์",
-   "อย่างอื่นเหมือน 1.16 • ไฟล์ Isuzu U5 โปรแกรมไม่แก้ checksum"
+   "กล่องใหม่: Hyundai H-1 (Delphi DCM3.7AP) และ Mitsubishi เบนซิน (Melco SH-2A / RH850 / M32R)",
+   "เพิ่มรุ่น: Toyota เบนซิน RH850 (1.5/2 MB), Bosch MED17.1.6 / EDC17CP10 / Benz MED17.7.2 และ Honda 37805",
+   "การ์ด IMMO ใหม่: Toyota V850 / RH850, Isuzu 1.9 RZ4E และ Honda Keihin 10 รุ่น",
+   "การ์ด EGR / DPF ใหม่: Captiva UGD83N (EGR+DPF), Mazda CX-3 4 MB, Isuzu EDC17C81 และ Benz GL166",
+   "แก้บันทึกหลังตัด DPF FULL CUT • คืนค่าการ์ดหลังย้อนกลับ • เอาการ์ด EGR 6G ออก • แปลอังกฤษ/ลาวครบ",
+   "อย่างอื่นเหมือน 1.18 • กล่องใหม่ทั้งหมดโปรแกรมไม่แก้ checksum (ให้เครื่องมือเขียนกล่องคำนวณ)"
   ],
   "min_version": "0",
-  "published": "2026-12-10"
+  "published": "2026-12-11"
  },
- "signature": "J/4Mr0RAVdAKnakoJU5qT1Q2NG6Z3vEeExCQE9qufeDVrchD2/FRP8Ak1ZWHZm+avCs+TVKZJyscc0106X0cDA=="
+ "signature": "H+P7LYGEIzJZqtMD7Wq78fXa3FLLz56jmV968Bb81y9DcA+c/LqNjWBWSzB2ZGRtWcMS9oYwQvho4drFW2joBA=="
 }

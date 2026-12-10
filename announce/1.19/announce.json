@@ -1,0 +1,43 @@
+{
+ "v": 1,
+ "version": "1.19",
+ "title": "เพิ่มกล่อง Hyundai H-1 / Mitsubishi Melco + การ์ด IMMO / EGR / DPF ใหม่",
+ "alt": "อัปเดต 1.19 มาแล้ว: เพิ่มกล่อง Hyundai H-1 (DCM3.7AP) และ Mitsubishi เบนซิน (Melco) • เพิ่ม Toyota เบนซิน RH850, Bosch MED17/EDC17, Honda 37805 • การ์ด IMMO ใหม่ Toyota V850/RH850, Isuzu 1.9 RZ4E, Honda 10 รุ่น • การ์ด EGR/DPF Captiva UGD83N, Mazda CX-3 4 MB, Isuzu EDC17C81, Benz GL166 • แก้บันทึกหลังตัด DPF FULL CUT • เปิดโปรแกรมแล้วกด “อัปเดตเลย”",
+ "changes": [
+  {
+   "text": "กล่องใหม่: Hyundai H-1 (Delphi DCM3.7AP) และ Mitsubishi เบนซิน (Melco SH-2A / RH850 / M32R)",
+   "kind": "new"
+  },
+  {
+   "text": "เพิ่มรุ่น: Toyota เบนซิน RH850 (1.5/2 MB), Bosch MED17.1.6 / EDC17CP10 / Benz MED17.7.2 และ Honda 37805",
+   "kind": "new"
+  },
+  {
+   "text": "การ์ด IMMO ใหม่: Toyota V850 / RH850, Isuzu 1.9 RZ4E และ Honda Keihin 10 รุ่น",
+   "kind": "new"
+  },
+  {
+   "text": "การ์ด EGR / DPF ใหม่: Captiva UGD83N (EGR+DPF), Mazda CX-3 4 MB, Isuzu EDC17C81 และ Benz GL166",
+   "kind": "new"
+  },
+  {
+   "text": "แก้บันทึกหลังตัด DPF FULL CUT • คืนค่าการ์ดหลังย้อนกลับ • เอาการ์ด EGR 6G ออก • แปลอังกฤษ/ลาวครบ",
+   "kind": "new"
+  },
+  {
+   "text": "อย่างอื่นเหมือน 1.18 • กล่องใหม่ทั้งหมดโปรแกรมไม่แก้ checksum (ให้เครื่องมือเขียนกล่องคำนวณ)",
+   "kind": "same"
+  }
+ ],
+ "images": [
+  {
+   "file": "offer.png",
+   "w": 1024,
+   "h": 1155,
+   "role": "howto",
+   "title": "update window"
+  }
+ ],
+ "date": "2026-12-11",
+ "size": 87440923
+}
