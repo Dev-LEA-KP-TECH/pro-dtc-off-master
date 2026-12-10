@@ -1,17 +1,18 @@
 {
  "manifest": {
-  "version": "1.16",
-  "url": "https://raw.githubusercontent.com/Dev-LEA-KP-TECH/pro-dtc-off-master/updates/PRO_DTC_OFF_MASTER_Setup_1.16.exe",
-  "sha256": "68d7c89327e42c768559ba6ac11bbc534096af011eba531be7702ac973c3e73b",
-  "size": 87355320,
+  "version": "1.18",
+  "url": "https://raw.githubusercontent.com/Dev-LEA-KP-TECH/pro-dtc-off-master/updates/PRO_DTC_OFF_MASTER_Setup_1.18.exe",
+  "sha256": "91324706cf55de065b83e528d757ebbcb44e51e20ff5ba4661b28ef072b1b2fd",
+  "size": 87369369,
   "notes": [
-   "รองรับไฟล์ Isuzu U5 ดีเซลคอมมอนเรล (D-Max / MU-X) — เปิดตาราง DTC และปิดรหัสได้",
-   "Isuzu: เพิ่มคู่มือตัดสายกันขโมย IMMO เด้งบอกขาที่ปลั๊ก ECU พร้อมผัง รูปจริง และใบตัดสาย PDF/QR",
-   "รองรับกล่อง Bosch EDC16 เพิ่ม (PSA, Chevrolet Captiva)",
-   "ปรับปรุงความเสถียรและหน้าตาโปรแกรม • โปรแกรมไม่แก้ checksum"
+   "Isuzu: การ์ด / สวิตช์ EGR ปิดรหัส P1404 (ตำแหน่งปิดวาล์ว EGR) ให้ด้วย ไม่ต้องกดปิดเอง",
+   "Isuzu U5 3.0 / 2.4: ไฟล์ที่ปิด DTC แล้วแสดงว่าปิด • กดปิดเขียนแบบไฟล์ปิด DTC ของ U5 • เปิดทั้งหมดพร้อม ORI ไม่ถาม ORI ซ้ำ",
+   "รหัส P1404 ของ Isuzu แสดงความหมายจริงแทน “ผู้ผลิตกำหนด”",
+   "ส่งสถิติการใช้งานให้ทีมงาน (เครื่องที่มี License) ไม่ส่งตัวไฟล์ / ชื่อไฟล์ • ดูรายละเอียดที่ “ความเป็นส่วนตัว” ในหน้าโปรไฟล์",
+   "อย่างอื่นเหมือน 1.16 • ไฟล์ Isuzu U5 โปรแกรมไม่แก้ checksum"
   ],
   "min_version": "0",
   "published": "2026-12-10"
  },
- "signature": "6/ZQ/KTDIldWip3K4FW1+ANswCsm4LzdKPZvAJxjsW3dH3Nw9JpAS2Vo92S8i+2ZyrI2L21N5PlckEvD4y5GCg=="
+ "signature": "J/4Mr0RAVdAKnakoJU5qT1Q2NG6Z3vEeExCQE9qufeDVrchD2/FRP8Ak1ZWHZm+avCs+TVKZJyscc0106X0cDA=="
 }
