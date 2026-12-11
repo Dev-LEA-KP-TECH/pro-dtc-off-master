@@ -1,19 +1,19 @@
 {
  "manifest": {
-  "version": "1.20",
-  "url": "https://raw.githubusercontent.com/Dev-LEA-KP-TECH/pro-dtc-off-master/updates/PRO_DTC_OFF_MASTER_Setup_1.20.exe",
-  "sha256": "a9698f047c51b0659940407bcff04a0f7bca949a66cb413b3f08f2fc8e4a8a41",
-  "size": 87823331,
+  "version": "1.21",
+  "url": "https://raw.githubusercontent.com/Dev-LEA-KP-TECH/pro-dtc-off-master/updates/PRO_DTC_OFF_MASTER_Setup_1.21.exe",
+  "sha256": "1d4e6943e3e2b9b3a1801b5d2c5554c107d87edf4bf771cd1577e22edb49b547",
+  "size": 87853111,
   "notes": [
-   "คำนวณ Checksum อัตโนมัติเพิ่ม 3 ตระกูล: Mitsubishi Denso 1/1.5 MB, Bosch EDC16C39 (1037513351) และ Honda Keihin 1/2 MB",
-   "การ์ด EGR / DPF ใหม่ +56 รุ่น: Mitsubishi Triton / Pajero 54 ซอฟต์แวร์ (EGR ล้วน) และ Mazda CX-5 (SH3L / SHT5) EGR+DPF",
-   "Toyota RH850: ปลดล็อก Hilux PC663-0K004 และเพิ่ม Revo 2024 (89663-FA364) เข้าการ์ด EGR FULL CUT",
-   "หน้าหลักใหม่: ตัวกรองรหัสตามระบบด่วน + ปุ่มเปิดโฟลเดอร์ไฟล์ที่บันทึก • แก้หน้าต่างตัดสาย IMMO พอดีจอ 1366×768",
-   "เพิ่มคำอธิบายรหัสเฉพาะยี่ห้อ P1xxx / IMMO +96 รหัส (6 ยี่ห้อ) • ปรับปรุงรายงานกล่องยังไม่รองรับและการส่งข้อมูลเมื่อเน็ตช้า",
-   "อย่างอื่นเหมือน 1.19 • กล่องตระกูลอื่นนอกเหนือจาก 5 ตระกูลที่รองรับยังคงให้เครื่องมือเขียนกล่องคำนวณ checksum"
+   "ใหม่: Nissan เบนซิน Hitachi Gen3 4 MB (237105EK1E) และ 2 MB (X-Trail T32) ปิด/เปิด DTC ได้ครบ",
+   "ใหม่: Mitsubishi New Triton 2 MB (SH72546 1860D29401/02) การ์ด EGR FULL CUT + Auto-Checksum 2 MB",
+   "Captiva C100 (P465.V60 / 1037391780): เปิดไฟล์อ่านเฉพาะคาลิเบรชัน + การ์ดคู่ EGR & DPF FULL CUT",
+   "Bosch ยุโรป +7 รุ่น: BMW EDC17C50/C41 (รหัส BMW + F10 DPF), MB M278, Audi Q7 และ Range Rover",
+   "ปลดล็อกเพิ่ม: Ford SID209 ORI 4→2 MB, Isuzu 98208813, Chev DCM3.7, Toyota MANKUNG_99 และ Honda Y840/Y860",
+   "แก้พรีเซ็ต IMMO Honda (Y730/Z520/Z550) + เพิ่ม RD7-T520/RNA-Y860 • อัปเกรดระบบค้นหาไฟล์ที่ทีมงานต้องการ"
   ],
   "min_version": "0",
-  "published": "2026-12-11"
+  "published": "2026-12-12"
  },
- "signature": "2mh/PS+HbZfG5udbOe7k6s6CvolIdksZu8AUDwc9AqFsceJrUZfBwAtJfd/F+l3ksNf1ogF+w3LdUHH4Nq1+BQ=="
+ "signature": "dizG8qmWdhbw76W5yif7r3xMeMaS+jw5bWpV5gcdznJ/+EKUk4nzgML6vSjslDwBi/QfKLLoOGRpPCrYkkDZDA=="
 }

@@ -1,0 +1,43 @@
+{
+ "v": 1,
+ "version": "1.21",
+ "title": "BMW EDC17C50/C41 • Nissan Gen3 2/4 MB • New Triton 2 MB • Captiva • Bosch +7 รุ่น",
+ "alt": "อัปเดต 1.21 มาแล้ว: Nissan เบนซิน Hitachi Gen3 4 MB (237105EK1E) และ 2 MB (X-Trail T32) ปิด/เปิด DTC ได้ครบ • Mitsubishi New Triton 2 MB (SH72546 1860D29401/02) การ์ด EGR FULL CUT + Auto-Checksum 2 MB • Captiva C100 (P465.V60 / 1037391780) เปิดไฟล์อ่านเฉพาะคาลิเบรชัน + การ์ดคู่ EGR & DPF FULL CUT • Bosch ยุโรป +7 รุ่น (BMW EDC17C50/C41 พร้อมรหัส BMW-XXXX00 + F10 DPF FULL CUT, MB M278 MED17.7, Audi Q7 EDC17_CP54, Range Rover EDC17CP55) • ปลดล็อก Ford SID209 ORI 4→2 MB, Isuzu 98208813, Chev DCM3.7, Toyota MANKUNG_99, Honda RNA-Y840/Y860 • แก้/เพิ่มพรีเซ็ต IMMO Honda + อัปเกรดระบบค้นหาไฟล์ • เปิดโปรแกรมแล้วกด “อัปเดตเลย”",
+ "changes": [
+  {
+   "text": "ใหม่: Nissan เบนซิน Hitachi Gen3 4 MB (237105EK1E) และ 2 MB (X-Trail T32) ปิด/เปิด DTC ได้ครบ",
+   "kind": "new"
+  },
+  {
+   "text": "ใหม่: Mitsubishi New Triton 2 MB (SH72546 1860D29401/02) การ์ด EGR FULL CUT + Auto-Checksum 2 MB",
+   "kind": "new"
+  },
+  {
+   "text": "Captiva C100 (P465.V60 / 1037391780): เปิดไฟล์อ่านเฉพาะคาลิเบรชัน + การ์ดคู่ EGR & DPF FULL CUT",
+   "kind": "new"
+  },
+  {
+   "text": "Bosch ยุโรป +7 รุ่น: BMW EDC17C50/C41 (รหัส BMW + F10 DPF), MB M278, Audi Q7 และ Range Rover",
+   "kind": "new"
+  },
+  {
+   "text": "ปลดล็อกเพิ่ม: Ford SID209 ORI 4→2 MB, Isuzu 98208813, Chev DCM3.7, Toyota MANKUNG_99 และ Honda Y840/Y860",
+   "kind": "new"
+  },
+  {
+   "text": "แก้พรีเซ็ต IMMO Honda (Y730/Z520/Z550) + เพิ่ม RD7-T520/RNA-Y860 • อัปเกรดระบบค้นหาไฟล์ที่ทีมงานต้องการ",
+   "kind": "fix"
+  }
+ ],
+ "images": [
+  {
+   "file": "offer.png",
+   "w": 1024,
+   "h": 1155,
+   "role": "howto",
+   "title": "update window"
+  }
+ ],
+ "date": "2026-12-12",
+ "size": 87853111
+}
