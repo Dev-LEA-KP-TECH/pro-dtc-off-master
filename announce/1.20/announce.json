@@ -1,0 +1,43 @@
+{
+ "v": 1,
+ "version": "1.20",
+ "title": "Auto-Checksum +3 ตระกูล • การ์ด EGR/DPF +56 รุ่น • UX หน้าหลักใหม่",
+ "alt": "อัปเดต 1.20 มาแล้ว: คำนวณ Checksum อัตโนมัติเพิ่ม 3 ตระกูล (Mitsubishi Denso 1/1.5 MB, Bosch EDC16C39 1037513351, Honda Keihin 1/2 MB) • การ์ด EGR/DPF ใหม่ +56 รุ่น (Mitsubishi Triton/Pajero 54 ซอฟต์แวร์ EGR ล้วน + Mazda CX-5 EGR+DPF) • Toyota RH850 ปลดล็อก PC663-0K004 และเพิ่ม Revo 2024 FA364 EGR FULL CUT • ตัวกรองรหัสตามระบบด่วน + ปุ่มเปิดโฟลเดอร์ + แก้หน้าต่างตัดสาย IMMO พอดีจอ 1366×768 • เพิ่มรหัสเฉพาะยี่ห้อ +96 รหัส • เปิดโปรแกรมแล้วกด “อัปเดตเลย”",
+ "changes": [
+  {
+   "text": "คำนวณ Checksum อัตโนมัติเพิ่ม 3 ตระกูล: Mitsubishi Denso 1/1.5 MB, Bosch EDC16C39 (1037513351) และ Honda Keihin 1/2 MB",
+   "kind": "new"
+  },
+  {
+   "text": "การ์ด EGR / DPF ใหม่ +56 รุ่น: Mitsubishi Triton / Pajero 54 ซอฟต์แวร์ (EGR ล้วน) และ Mazda CX-5 (SH3L / SHT5) EGR+DPF",
+   "kind": "new"
+  },
+  {
+   "text": "Toyota RH850: ปลดล็อก Hilux PC663-0K004 และเพิ่ม Revo 2024 (89663-FA364) เข้าการ์ด EGR FULL CUT",
+   "kind": "new"
+  },
+  {
+   "text": "หน้าหลักใหม่: ตัวกรองรหัสตามระบบด่วน + ปุ่มเปิดโฟลเดอร์ไฟล์ที่บันทึก • แก้หน้าต่างตัดสาย IMMO พอดีจอ 1366×768",
+   "kind": "fix"
+  },
+  {
+   "text": "เพิ่มคำอธิบายรหัสเฉพาะยี่ห้อ P1xxx / IMMO +96 รหัส (6 ยี่ห้อ) • ปรับปรุงรายงานกล่องยังไม่รองรับและการส่งข้อมูลเมื่อเน็ตช้า",
+   "kind": "new"
+  },
+  {
+   "text": "อย่างอื่นเหมือน 1.19 • กล่องตระกูลอื่นนอกเหนือจาก 5 ตระกูลที่รองรับยังคงให้เครื่องมือเขียนกล่องคำนวณ checksum",
+   "kind": "same"
+  }
+ ],
+ "images": [
+  {
+   "file": "offer.png",
+   "w": 1024,
+   "h": 1155,
+   "role": "howto",
+   "title": "update window"
+  }
+ ],
+ "date": "2026-12-11",
+ "size": 87823331
+}

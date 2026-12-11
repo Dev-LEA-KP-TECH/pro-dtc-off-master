@@ -1,19 +1,19 @@
 {
  "manifest": {
-  "version": "1.19",
-  "url": "https://raw.githubusercontent.com/Dev-LEA-KP-TECH/pro-dtc-off-master/updates/PRO_DTC_OFF_MASTER_Setup_1.19.exe",
-  "sha256": "8b1add4ba43cae979448ed52b0caaa0777a669deb8e31bc4306965bc8ca385fc",
-  "size": 87440923,
+  "version": "1.20",
+  "url": "https://raw.githubusercontent.com/Dev-LEA-KP-TECH/pro-dtc-off-master/updates/PRO_DTC_OFF_MASTER_Setup_1.20.exe",
+  "sha256": "a9698f047c51b0659940407bcff04a0f7bca949a66cb413b3f08f2fc8e4a8a41",
+  "size": 87823331,
   "notes": [
-   "กล่องใหม่: Hyundai H-1 (Delphi DCM3.7AP) และ Mitsubishi เบนซิน (Melco SH-2A / RH850 / M32R)",
-   "เพิ่มรุ่น: Toyota เบนซิน RH850 (1.5/2 MB), Bosch MED17.1.6 / EDC17CP10 / Benz MED17.7.2 และ Honda 37805",
-   "การ์ด IMMO ใหม่: Toyota V850 / RH850, Isuzu 1.9 RZ4E และ Honda Keihin 10 รุ่น",
-   "การ์ด EGR / DPF ใหม่: Captiva UGD83N (EGR+DPF), Mazda CX-3 4 MB, Isuzu EDC17C81 และ Benz GL166",
-   "แก้บันทึกหลังตัด DPF FULL CUT • คืนค่าการ์ดหลังย้อนกลับ • เอาการ์ด EGR 6G ออก • แปลอังกฤษ/ลาวครบ",
-   "อย่างอื่นเหมือน 1.18 • กล่องใหม่ทั้งหมดโปรแกรมไม่แก้ checksum (ให้เครื่องมือเขียนกล่องคำนวณ)"
+   "คำนวณ Checksum อัตโนมัติเพิ่ม 3 ตระกูล: Mitsubishi Denso 1/1.5 MB, Bosch EDC16C39 (1037513351) และ Honda Keihin 1/2 MB",
+   "การ์ด EGR / DPF ใหม่ +56 รุ่น: Mitsubishi Triton / Pajero 54 ซอฟต์แวร์ (EGR ล้วน) และ Mazda CX-5 (SH3L / SHT5) EGR+DPF",
+   "Toyota RH850: ปลดล็อก Hilux PC663-0K004 และเพิ่ม Revo 2024 (89663-FA364) เข้าการ์ด EGR FULL CUT",
+   "หน้าหลักใหม่: ตัวกรองรหัสตามระบบด่วน + ปุ่มเปิดโฟลเดอร์ไฟล์ที่บันทึก • แก้หน้าต่างตัดสาย IMMO พอดีจอ 1366×768",
+   "เพิ่มคำอธิบายรหัสเฉพาะยี่ห้อ P1xxx / IMMO +96 รหัส (6 ยี่ห้อ) • ปรับปรุงรายงานกล่องยังไม่รองรับและการส่งข้อมูลเมื่อเน็ตช้า",
+   "อย่างอื่นเหมือน 1.19 • กล่องตระกูลอื่นนอกเหนือจาก 5 ตระกูลที่รองรับยังคงให้เครื่องมือเขียนกล่องคำนวณ checksum"
   ],
   "min_version": "0",
   "published": "2026-12-11"
  },
- "signature": "H+P7LYGEIzJZqtMD7Wq78fXa3FLLz56jmV968Bb81y9DcA+c/LqNjWBWSzB2ZGRtWcMS9oYwQvho4drFW2joBA=="
+ "signature": "2mh/PS+HbZfG5udbOe7k6s6CvolIdksZu8AUDwc9AqFsceJrUZfBwAtJfd/F+l3ksNf1ogF+w3LdUHH4Nq1+BQ=="
 }
