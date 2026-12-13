@@ -1,19 +1,17 @@
 {
  "manifest": {
-  "version": "1.22",
-  "url": "https://raw.githubusercontent.com/Dev-LEA-KP-TECH/pro-dtc-off-master/updates/PRO_DTC_OFF_MASTER_Setup_1.22.exe",
-  "sha256": "a3f9ee3d3658dd7374d2dd6bebeb70ed4d4a3e507bb77382b6ab5ff24f31dca9",
-  "size": 88370254,
+  "version": "1.23",
+  "url": "https://raw.githubusercontent.com/Dev-LEA-KP-TECH/pro-dtc-off-master/updates/PRO_DTC_OFF_MASTER_Setup_1.23.exe",
+  "sha256": "cc4e176df4c418237f3a108a5f74e16cb575df314eabff7e556ab0cac942f18e",
+  "size": 88381929,
   "notes": [
-   "ปรับโฉมหน้าตา M-01 RX-Armor ปาดมุม 45° + ไอคอน PRO ใหม่ และย้าย “ซื้อไฟล์จูน” เข้าหน้าบัญชี",
-   "ใหม่ 4 เครื่องมือช่าง: วางหลายรหัส/สแกนรูปถ่าย (OCR), คัดลอกสรุป LINE, เทียบ ORI และกันเซฟทับ ORI",
-   "พจนานุกรม BMW-XXXX00 และรหัสเฉพาะ 12 ยี่ห้อ (+228 คีย์) จัดกลุ่ม EGR/DPF/SCR ให้ BMW อัตโนมัติ",
-   "Auto-Checksum +7 ตระกูล (รวม 12): Isuzu Transtron, Toyota V850, Hino, Nissan, Mazda, Hyundai",
-   "การ์ด 1 คลิก +27 รุ่น (EGR/DPF/AdBlue 16 + IMMO 11) + แก้ความปลอดภัย 3 จุด + Toyota คืน EGR +29 รุ่น",
-   "ปลดล็อก Bosch +5 รุ่น (MB MED17.7.2/CP46, Porsche, BMW MEV17/MD1) + BMW EDC16 12 รุ่น + เชฟ 12634240"
+   "เชื่อมระบบสมาชิก proremapx.com เต็มรูปแบบ: สะสมสถิติงาน ภารกิจ ลีก และ PRO Coin อัตโนมัติ",
+   "ตรวจสิทธิ์ License และต่ออายุ Stripe พร้อมเพย์ออโต้ 4 วิผ่าน proremapx.com (มีเซิร์ฟเวอร์สำรองอัตโนมัติ)",
+   "อัปเดตโปรแกรมผ่าน proremapx.com เซ็นดิจิทัล Ed25519 + ล็อกสิทธิ์ตามคีย์ พร้อมตรวจโดเมนปลายทางปลอดภัย",
+   "เสริมความปลอดภัย: ป้องกัน URL/Redirect ปลอม ปิดบังชื่อผู้ใช้ในรายงานแครช และตัดการส่งรายงาน ECU ซ้ำ"
   ],
   "min_version": "0",
-  "published": "2026-12-13"
+  "published": "2026-12-14"
  },
- "signature": "qss81y4djcMlJ2zslAkXLCykHK6V2PuDXPKwY9junagfrKkqH1Zrk2i8QTudLoWEC2QHmVhNx3AoH4BwjkjIAA=="
+ "signature": "02s+MUP4dwYUDCzQ9mSVjlq3+J/Vve7ZgHb9BcLb3DJ9GdARljDV9Umy/WSwR7BXPHgEtFmsT3xgj7bOKV2oDA=="
 }
