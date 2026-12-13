@@ -1,0 +1,43 @@
+{
+ "v": 1,
+ "version": "1.22",
+ "title": "โฉมใหม่ M-01 + ไอคอน PRO • 4 เครื่องมือช่าง • พจนานุกรม BMW • Auto-CS +7 • การ์ด +27 รุ่น",
+ "alt": "อัปเดต 1.22 มาแล้ว: ปรับโฉมหน้าตา M-01 RX-Armor ปาดมุม 45° + ไอคอน PRO ใหม่ และย้าย “ซื้อไฟล์จูน” เข้าหน้าบัญชี • ใหม่ 4 เครื่องมือช่าง: วางหลายรหัส/สแกนรูปถ่าย (OCR), คัดลอกสรุป LINE, เทียบ ORI และกันเซฟทับ ORI • พจนานุกรม BMW-XXXX00 และรหัสเฉพาะ 12 ยี่ห้อ (+228 คีย์) จัดกลุ่ม EGR/DPF/SCR ให้ BMW อัตโนมัติ • Auto-Checksum +7 ตระกูล (รวม 12): Isuzu Transtron, Toyota V850, Hino, Nissan, Mazda, Hyundai • การ์ด 1 คลิก +27 รุ่น (EGR/DPF/AdBlue 16 + IMMO 11) + แก้ความปลอดภัย 3 จุด + Toyota คืน EGR +29 รุ่น • ปลดล็อก Bosch +5 รุ่น (MB MED17.7.2/CP46, Porsche, BMW MEV17/MD1) + BMW EDC16 12 รุ่น + เชฟ 12634240 • เปิดโปรแกรมแล้วกด “อัปเดตเลย”",
+ "changes": [
+  {
+   "text": "ปรับโฉมหน้าตา M-01 RX-Armor ปาดมุม 45° + ไอคอน PRO ใหม่ และย้าย “ซื้อไฟล์จูน” เข้าหน้าบัญชี",
+   "kind": "new"
+  },
+  {
+   "text": "ใหม่ 4 เครื่องมือช่าง: วางหลายรหัส/สแกนรูปถ่าย (OCR), คัดลอกสรุป LINE, เทียบ ORI และกันเซฟทับ ORI",
+   "kind": "new"
+  },
+  {
+   "text": "พจนานุกรม BMW-XXXX00 และรหัสเฉพาะ 12 ยี่ห้อ (+228 คีย์) จัดกลุ่ม EGR/DPF/SCR ให้ BMW อัตโนมัติ",
+   "kind": "new"
+  },
+  {
+   "text": "Auto-Checksum +7 ตระกูล (รวม 12): Isuzu Transtron, Toyota V850, Hino, Nissan, Mazda, Hyundai",
+   "kind": "new"
+  },
+  {
+   "text": "การ์ด 1 คลิก +27 รุ่น (EGR/DPF/AdBlue 16 + IMMO 11) + แก้ความปลอดภัย 3 จุด + Toyota คืน EGR +29 รุ่น",
+   "kind": "new"
+  },
+  {
+   "text": "ปลดล็อก Bosch +5 รุ่น (MB MED17.7.2/CP46, Porsche, BMW MEV17/MD1) + BMW EDC16 12 รุ่น + เชฟ 12634240",
+   "kind": "new"
+  }
+ ],
+ "images": [
+  {
+   "file": "offer.png",
+   "w": 1024,
+   "h": 1155,
+   "role": "howto",
+   "title": "update window"
+  }
+ ],
+ "date": "2026-12-13",
+ "size": 88370254
+}

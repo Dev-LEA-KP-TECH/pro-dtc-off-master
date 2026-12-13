@@ -1,0 +1,10 @@
+{
+ "manifest": {
+  "version": "1.22",
+  "pack_sha256": "ce7e7841338f860ff425feaa6cb24c17b4bd783d461d42ff41d10a1b01da3536",
+  "images": {
+   "offer.png": "104d1674618e1c54abf97bfd16c1a95f7ed0a879596f6bba00fc671f8b1544b8"
+  }
+ },
+ "signature": "oNGw1Qp94tMuWiu5FOfTizviqvvlVPxYF5jk44YbQbCkVYirWzd70q6cLkSzneW6cih3jyMoPK7DBj9uEsWrDQ=="
+}
