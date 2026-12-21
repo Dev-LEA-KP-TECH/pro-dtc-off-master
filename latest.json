@@ -1,17 +1,17 @@
 {
  "manifest": {
-  "version": "1.23",
-  "url": "https://raw.githubusercontent.com/Dev-LEA-KP-TECH/pro-dtc-off-master/updates/PRO_DTC_OFF_MASTER_Setup_1.23.exe",
-  "sha256": "cc4e176df4c418237f3a108a5f74e16cb575df314eabff7e556ab0cac942f18e",
-  "size": 88381929,
+  "version": "1.24",
+  "url": "https://raw.githubusercontent.com/Dev-LEA-KP-TECH/pro-dtc-off-master/updates/PRO_DTC_OFF_MASTER_Setup_1.24.exe",
+  "sha256": "6e7f277603ad058351364fcfa2119387dba6b39589c3ff6b89e7a0458db7a562",
+  "size": 88436262,
   "notes": [
-   "เชื่อมระบบสมาชิก proremapx.com เต็มรูปแบบ: สะสมสถิติงาน ภารกิจ ลีก และ PRO Coin อัตโนมัติ",
-   "ตรวจสิทธิ์ License และต่ออายุ Stripe พร้อมเพย์ออโต้ 4 วิผ่าน proremapx.com (มีเซิร์ฟเวอร์สำรองอัตโนมัติ)",
-   "อัปเดตโปรแกรมผ่าน proremapx.com เซ็นดิจิทัล Ed25519 + ล็อกสิทธิ์ตามคีย์ พร้อมตรวจโดเมนปลายทางปลอดภัย",
-   "เสริมความปลอดภัย: ป้องกัน URL/Redirect ปลอม ปิดบังชื่อผู้ใช้ในรายงานแครช และตัดการส่งรายงาน ECU ซ้ำ"
+   "ระบบหาตาราง DTC 3 ชั้น: ค้นหาตารางรุ่นพี่น้องอัตโนมัติ (Isuzu U5 / Isuzu Denso / Nissan Denso / Denso SH / EDC16)",
+   "ช่วยกู้ตารางถูกลบ 1 คลิก: ตรวจเจอไฟล์ ORI ในโฟลเดอร์เดียวกันและเปิดกู้ตารางทันที + รองรับแนบ ORI ไฟล์จูน",
+   "ใหม่: Mazda3 เบนซิน (Z6TNEB000 / LFVAEB000) ปิดสวิตช์ CAT (P0420) พร้อมอัปเกรดสแกนเนอร์ DCM3.7 และ Ford SID",
+   "แก้บัคและเสริมความเสถียร: เปิดซ้ำไฟล์ U5 ปิดทั้งหมดโดยไม่มี ORI, แคชไม่ค้าง RAM และกันแครชหน้าเทียบไฟล์"
   ],
   "min_version": "0",
-  "published": "2026-12-14"
+  "published": "2026-12-22"
  },
- "signature": "02s+MUP4dwYUDCzQ9mSVjlq3+J/Vve7ZgHb9BcLb3DJ9GdARljDV9Umy/WSwR7BXPHgEtFmsT3xgj7bOKV2oDA=="
+ "signature": "zzSsd/gqZtD6VCTh7ifRBP4aVMN1pPZBUj93XYnwGR7ElTh7HhBN2PwJL+fjI22KPc4BryYp+n3d407m7ZzXAA=="
 }
