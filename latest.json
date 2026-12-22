@@ -1,17 +1,17 @@
 {
  "manifest": {
-  "version": "1.24",
-  "url": "https://raw.githubusercontent.com/Dev-LEA-KP-TECH/pro-dtc-off-master/updates/PRO_DTC_OFF_MASTER_Setup_1.24.exe",
-  "sha256": "6e7f277603ad058351364fcfa2119387dba6b39589c3ff6b89e7a0458db7a562",
-  "size": 88436262,
+  "version": "1.25",
+  "url": "https://raw.githubusercontent.com/Dev-LEA-KP-TECH/pro-dtc-off-master/updates/PRO_DTC_OFF_MASTER_Setup_1.25.exe",
+  "sha256": "f73b834e57e51746c79fb61c06f84e0ee5692b39bb7bfd41cf722d322fe33d90",
+  "size": 97579142,
   "notes": [
-   "ระบบหาตาราง DTC 3 ชั้น: ค้นหาตารางรุ่นพี่น้องอัตโนมัติ (Isuzu U5 / Isuzu Denso / Nissan Denso / Denso SH / EDC16)",
-   "ช่วยกู้ตารางถูกลบ 1 คลิก: ตรวจเจอไฟล์ ORI ในโฟลเดอร์เดียวกันและเปิดกู้ตารางทันที + รองรับแนบ ORI ไฟล์จูน",
-   "ใหม่: Mazda3 เบนซิน (Z6TNEB000 / LFVAEB000) ปิดสวิตช์ CAT (P0420) พร้อมอัปเกรดสแกนเนอร์ DCM3.7 และ Ford SID",
-   "แก้บัคและเสริมความเสถียร: เปิดซ้ำไฟล์ U5 ปิดทั้งหมดโดยไม่มี ORI, แคชไม่ค้าง RAM และกันแครชหน้าเทียบไฟล์"
+   "อัปเกรด Toyota Vigo / Revo ครบระบบ: ปลดล็อกรหัส B/C/U (รวม B2799/A/C) + การ์ด EGR FULL CUT ครบ 214+ รุ่นและโครงสร้าง Vigo Gen1",
+   "ใหม่: ปุ่มหมวด “VNT / เทอร์โบ” (31 รหัส, กันปิดบูสต์เกิน) + ฐาน Toyota 1,251 ซอฟต์แวร์กู้รหัสถูกลบอัตโนมัติ",
+   "ใหม่: เครื่องมือสร้าง / ตรวจ ORI ระบบ 6 ด่าน 0-FP (จากพี่น้อง SW แฝด) + เกราะ ORI Purity Shield เตือนไฟล์ไม่บริสุทธิ์",
+   "อัปเกรดกู้ ORI อัตโนมัติ (ค้นหาโฟลเดอร์ ORI/STOCK ข้างเคียง) + ปรับจอเล็กแสดงการ์ดสวิตช์ครบทุกใบไม่ถูกตัด"
   ],
   "min_version": "0",
   "published": "2026-12-22"
  },
- "signature": "zzSsd/gqZtD6VCTh7ifRBP4aVMN1pPZBUj93XYnwGR7ElTh7HhBN2PwJL+fjI22KPc4BryYp+n3d407m7ZzXAA=="
+ "signature": "BOqVwaQI5h9MfYIOzao5eWcLVs0KdSoSoaYphYXAdhadeL+Au2UI/HiQ9sW+E/tFqWUgH4qXCcn7XxJPYvnVDA=="
 }
