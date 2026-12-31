@@ -1,17 +1,17 @@
 {
  "manifest": {
-  "version": "1.25",
-  "url": "https://raw.githubusercontent.com/Dev-LEA-KP-TECH/pro-dtc-off-master/updates/PRO_DTC_OFF_MASTER_Setup_1.25.exe",
-  "sha256": "f73b834e57e51746c79fb61c06f84e0ee5692b39bb7bfd41cf722d322fe33d90",
-  "size": 97579142,
+  "version": "1.26",
+  "url": "https://raw.githubusercontent.com/Dev-LEA-KP-TECH/pro-dtc-off-master/updates/PRO_DTC_OFF_MASTER_Setup_1.26.exe",
+  "sha256": "99784ba549d794f9dd9b4bfbbf7061e2f0003cf24345fc2983c48c661d943ea5",
+  "size": 84989142,
   "notes": [
-   "อัปเกรด Toyota Vigo / Revo ครบระบบ: ปลดล็อกรหัส B/C/U (รวม B2799/A/C) + การ์ด EGR FULL CUT ครบ 214+ รุ่นและโครงสร้าง Vigo Gen1",
-   "ใหม่: ปุ่มหมวด “VNT / เทอร์โบ” (31 รหัส, กันปิดบูสต์เกิน) + ฐาน Toyota 1,251 ซอฟต์แวร์กู้รหัสถูกลบอัตโนมัติ",
-   "ใหม่: เครื่องมือสร้าง / ตรวจ ORI ระบบ 6 ด่าน 0-FP (จากพี่น้อง SW แฝด) + เกราะ ORI Purity Shield เตือนไฟล์ไม่บริสุทธิ์",
-   "อัปเกรดกู้ ORI อัตโนมัติ (ค้นหาโฟลเดอร์ ORI/STOCK ข้างเคียง) + ปรับจอเล็กแสดงการ์ดสวิตช์ครบทุกใบไม่ถูกตัด"
+   "รองรับกล่องเพิ่ม + อัปเกรดสวิตช์: Ford / Mazda T5 EDC16C7, Honda Keihin 163 ซอฟต์แวร์, ระบบสวิตช์ v2.2 (432 แพ็ก) + การ์ด DPF/IMMO เพิ่ม",
+   "ใหม่: คำนวณ Checksum อัตโนมัติครบ 20 ตระกูล + ตรวจสุขภาพไฟล์ (File Health), ปุ่มงานยอดนิยม 1 คลิก, โอนชุดปิด DTC ข้ามไฟล์ และคลัง ORI ร้าน",
+   "ใหม่: สมุดประวัติงานอู่ + ออกใบรับรอง PDF / การ์ดภาพ PNG, พจนานุกรม DTC ออฟไลน์ และสแกนรูปโค้ดหลายภาพพร้อมรหัส VAG / Benz",
+   "อัปเกรดระบบค้นหา DTC รุ่นพี่น้องครอบคลุม 13 ตระกูล + วินิจฉัยไฟล์ที่เปิดไม่ได้อัจฉริยะ และแก้บัคหน้าจอเล็ก/ภาษาครบ 3 ภาษา"
   ],
   "min_version": "0",
-  "published": "2026-12-22"
+  "published": "2026-12-31"
  },
- "signature": "BOqVwaQI5h9MfYIOzao5eWcLVs0KdSoSoaYphYXAdhadeL+Au2UI/HiQ9sW+E/tFqWUgH4qXCcn7XxJPYvnVDA=="
+ "signature": "Tg1CHngbzUQlM85AHOw+oQmFBWTa7M4DAEmL+1cfovwQeuyz8mR6ec2ck0Evct0ReMTJWn85HnRWHDPXdSVeBw=="
 }
